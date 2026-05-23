@@ -1,0 +1,297 @@
+skill,category,aliases
+python,Programming,python programming|python language|python3
+java,Programming,java programming|core java|java se
+c,Programming,c programming|c language
+c++,Programming,cpp|c plus plus|cplusplus
+c#,Programming,c sharp|csharp|dotnet csharp
+javascript,Programming,js|java script|vanilla js
+typescript,Programming,ts|type script
+php,Programming,php language|php programming
+ruby,Programming,ruby programming|ruby language
+go,Programming,golang|go language|go programming
+rust,Programming,rust language|rust programming
+swift,Programming,swift programming|swift language
+kotlin,Programming,kotlin language|kotlin programming
+scala,Programming,scala language|scala programming
+r programming,Programming,r language|r studio|rstudio
+matlab,Programming,matlab programming|matrix laboratory
+bash,Programming,shell scripting|bash scripting|shell script
+powershell,Programming,powershell scripting|windows shell
+perl,Programming,perl scripting
+lua,Programming,lua programming
+dart,Programming,dart language
+html,Web Development,html5|hypertext markup language
+css,Web Development,css3|cascading style sheets
+sass,Web Development,scss|sass css
+bootstrap,Web Development,bootstrap framework
+tailwind css,Web Development,tailwind|tailwindcss
+material ui,Web Development,mui|material design
+react,Web Development,reactjs|react.js|react framework
+next.js,Web Development,nextjs|next js
+vue.js,Web Development,vuejs|vue js
+nuxt.js,Web Development,nuxtjs|nuxt js
+angular,Web Development,angular framework|angularjs
+svelte,Web Development,sveltekit|svelte js
+jquery,Web Development,jquery library
+node.js,Web Development,nodejs|node js
+express.js,Web Development,expressjs|express framework
+nestjs,Web Development,nest js|nest framework
+frontend development,Web Development,front end development|frontend
+backend development,Web Development,back end development|backend
+full stack development,Web Development,fullstack|full stack
+responsive design,Web Development,mobile responsive|responsive web design
+web accessibility,Web Development,a11y|accessibility
+seo,Web Development,search engine optimization
+web performance,Web Development,page speed|website optimization
+sql,Database,structured query language
+mysql,Database,my sql|mysql database
+postgresql,Database,postgres|postgre sql|postgres database
+mongodb,Database,mongo db|mongodb database
+sqlite,Database,sqlite database
+mariadb,Database,maria db
+oracle database,Database,oracle db
+sql server,Database,microsoft sql server|mssql
+redis,Database,redis cache|redis database
+cassandra,Database,apache cassandra
+dynamodb,Database,aws dynamodb
+elasticsearch,Database,elastic search
+opensearch,Database,open search
+firebase,Database,google firebase|firebase database
+supabase,Database,supabase database
+neo4j,Database,graph database|neo4j database
+database design,Database,db design|schema design
+database normalization,Database,normalization|normal forms
+query optimization,Database,sql optimization|database optimization
+stored procedures,Database,stored procedure|sql procedures
+machine learning,AI/ML,ml|machine learning model|ml model
+supervised learning,AI/ML,classification and regression|labeled data learning
+unsupervised learning,AI/ML,clustering|dimensionality reduction
+semi supervised learning,AI/ML,semi-supervised learning
+reinforcement learning,AI/ML,rl|agent learning
+deep learning,AI/ML,neural networks|neural network|dl
+artificial intelligence,AI/ML,ai|intelligent systems
+data science,AI/ML,data scientist|data science workflow
+data analysis,AI/ML,data analytics|data analyst
+predictive modeling,AI/ML,prediction model|predictive analytics
+classification,AI/ML,classifier|classification model
+regression,AI/ML,regression model
+clustering,AI/ML,cluster analysis|cluster model
+recommendation system,AI/ML,recommender system|recommendation engine
+anomaly detection,AI/ML,outlier detection|fraud detection
+time series forecasting,AI/ML,time series prediction|forecasting
+decision tree,AI/ML,decision trees
+random forest,AI/ML,random forests
+gradient boosting,AI/ML,boosting model
+linear regression,AI/ML,ordinary least squares|ols
+logistic regression,AI/ML,logistic model
+support vector machine,AI/ML,svm|support vector classifier
+naive bayes,AI/ML,bayes classifier
+knn,AI/ML,k nearest neighbors|k-nearest neighbors
+k means,AI/ML,kmeans|k-means clustering
+pca,AI/ML,principal component analysis
+feature scaling,AI/ML,standardization|normalization
+bias variance,AI/ML,bias variance tradeoff
+overfitting,AI/ML,model overfitting
+underfitting,AI/ML,model underfitting
+nlp,NLP,natural language processing|language processing
+text classification,NLP,text classifier|document classification
+sentiment analysis,NLP,opinion mining|sentiment classifier
+named entity recognition,NLP,ner|entity extraction
+topic modeling,NLP,lda topic modeling|topic extraction
+text summarization,NLP,summarization|document summarization
+question answering,NLP,qa system|answer extraction
+semantic search,NLP,meaning based search|semantic retrieval
+information retrieval,NLP,ir system|document retrieval
+tokenization,NLP,text tokenization|word tokenization
+stemming,NLP,word stemming|stemmer
+lemmatization,NLP,word lemmatization|lemmatizer
+part of speech tagging,NLP,pos tagging|pos tagger
+dependency parsing,NLP,syntactic parsing
+language modeling,NLP,language model
+word embeddings,NLP,word2vec|glove embeddings|fasttext
+sentence embeddings,NLP,sentence transformer|text embeddings
+tf-idf,NLP,term frequency inverse document frequency|tfidf
+cosine similarity,NLP,cosine distance|text similarity
+bag of words,NLP,bow|count vectorizer
+n-grams,NLP,bigram|trigram
+computer vision,Computer Vision,cv|vision ai
+image classification,Computer Vision,image classifier
+object detection,Computer Vision,yolo|ssd detection|faster rcnn
+image segmentation,Computer Vision,semantic segmentation|instance segmentation
+ocr,Computer Vision,optical character recognition|text extraction from image
+face recognition,Computer Vision,facial recognition
+opencv,Computer Vision,cv2|open cv
+image processing,Computer Vision,digital image processing
+numpy,Python Library,numerical python|np
+pandas,Python Library,pandas library|dataframe|data frame
+matplotlib,Python Library,matplotlib pyplot|pyplot
+seaborn,Python Library,seaborn library
+plotly,Python Library,plotly dashboard|interactive charts
+scikit-learn,Python Library,sklearn|sci kit learn|sk learn
+scipy,Python Library,scientific python
+statsmodels,Python Library,statistical modeling
+beautifulsoup,Python Library,bs4|beautiful soup
+requests,Python Library,python requests|http requests
+selenium,Python Library,web automation|browser automation
+scrapy,Python Library,web scraping framework
+pydantic,Python Library,data validation|python validation
+pytest,Python Library,python testing|unit testing
+tensorflow,Deep Learning,tensor flow|tf
+pytorch,Deep Learning,torch|py torch
+keras,Deep Learning,keras api
+xgboost,Machine Learning Library,xgb|extreme gradient boosting
+lightgbm,Machine Learning Library,light gradient boosting|lgbm
+catboost,Machine Learning Library,cat boost
+hugging face,Generative AI,huggingface|hf transformers
+transformers,Generative AI,transformer models|transformer architecture
+llm,Generative AI,large language model|large language models
+generative ai,Generative AI,genai|gen ai|generative artificial intelligence
+prompt engineering,Generative AI,prompt design|prompting
+rag,Generative AI,retrieval augmented generation
+langchain,Generative AI,lang chain
+llamaindex,Generative AI,llama index
+openai api,Generative AI,openai|chatgpt api|gpt api
+gemini api,Generative AI,google gemini|gemini
+claude api,Generative AI,anthropic claude|claude
+ollama,Generative AI,local llm|ollama model
+fine tuning,Generative AI,finetuning|model fine tuning
+function calling,Generative AI,tool calling|llm tools
+agentic ai,Generative AI,ai agents|llm agents
+multi agent system,Generative AI,multi-agent system|agent workflow
+vector database,Vector Database,vector db|embedding database
+pinecone,Vector Database,pinecone vector database
+chroma,Vector Database,chroma db|chromadb
+faiss,Vector Database,facebook ai similarity search
+weaviate,Vector Database,weaviate vector database
+qdrant,Vector Database,qdrant vector database
+milvus,Vector Database,milvus vector database
+streamlit,Application,streamlit app|streamlit dashboard
+gradio,Application,gradio app|ml demo app
+flask,Application,flask api|flask app
+fastapi,Application,fast api|fastapi backend
+django,Application,django framework|django app
+api,Application,application programming interface
+rest api,Application,restful api|restful service
+graphql,Application,graphql api
+postman,Application,api testing|postman api
+swagger,Application,openapi docs|api documentation
+jwt,Application,json web token|jwt authentication
+authentication,Application,user authentication|auth system
+authorization,Application,access control|user permission
+oauth,Application,oauth2|oauth authentication
+microservices,Software Engineering,microservice architecture|distributed services
+monolithic architecture,Software Engineering,monolith|monolithic app
+software architecture,Software Engineering,system architecture|application architecture
+design patterns,Software Engineering,software design patterns
+oop,Software Engineering,object oriented programming|object-oriented programming
+functional programming,Software Engineering,fp
+clean code,Software Engineering,readable code|code quality
+debugging,Software Engineering,bug fixing|troubleshooting
+unit testing,Software Engineering,test cases|testing
+integration testing,Software Engineering,api testing
+agile,Software Engineering,agile methodology|scrum
+scrum,Software Engineering,sprint planning|scrum framework
+git,DevOps,version control|source control
+github,DevOps,git hub|github repo
+gitlab,DevOps,git lab
+bitbucket,DevOps,bit bucket
+docker,DevOps,containerization|docker container
+kubernetes,DevOps,k8s|container orchestration
+linux,Operating System,ubuntu|debian|linux server
+nginx,DevOps,nginx server|reverse proxy
+apache server,DevOps,apache http server
+ci cd,DevOps,continuous integration|continuous deployment|cicd
+github actions,DevOps,github workflow|ci cd pipeline
+jenkins,DevOps,jenkins pipeline
+terraform,DevOps,infrastructure as code|iac
+ansible,DevOps,configuration management
+prometheus,DevOps,monitoring system
+grafana,DevOps,grafana dashboard|monitoring dashboard
+aws,Cloud,amazon web services
+ec2,Cloud,aws ec2|elastic compute cloud
+s3,Cloud,aws s3|simple storage service
+lambda,Cloud,aws lambda|serverless function
+rds,Cloud,aws rds|relational database service
+ecr,Cloud,aws ecr|elastic container registry
+ecs,Cloud,aws ecs|elastic container service
+eks,Cloud,aws eks|elastic kubernetes service
+app runner,Cloud,aws app runner
+cloudwatch,Cloud,aws cloudwatch|monitoring logs
+iam,Cloud,aws iam|identity access management
+vpc,Cloud,aws vpc|virtual private cloud
+cloudfront,Cloud,aws cloudfront|cdn
+route 53,Cloud,aws route53|dns service
+azure,Cloud,microsoft azure|azure cloud
+azure functions,Cloud,serverless azure
+azure devops,Cloud,azure pipelines
+gcp,Cloud,google cloud platform
+cloud run,Cloud,google cloud run
+cloud functions,Cloud,google cloud functions
+firebase hosting,Cloud,firebase deployment
+vercel,Deployment,vercel deployment
+netlify,Deployment,netlify deployment
+render,Deployment,render deployment
+railway,Deployment,railway deployment
+heroku,Deployment,heroku app
+data preprocessing,ML Engineering,data cleaning|preprocessing
+data cleaning,ML Engineering,cleaning data|clean dataset
+missing value handling,ML Engineering,missing data|null values
+outlier handling,ML Engineering,outlier treatment|outlier removal
+feature engineering,ML Engineering,feature extraction|feature creation
+feature selection,ML Engineering,select features
+model training,ML Engineering,training model|train model
+model evaluation,ML Engineering,evaluation metrics
+cross validation,ML Engineering,k fold|kfold validation
+hyperparameter tuning,ML Engineering,grid search|random search|bayesian optimization
+model deployment,ML Engineering,deploy model|deployment
+model monitoring,ML Engineering,monitor model|drift monitoring
+data drift,ML Engineering,dataset shift|input drift
+concept drift,ML Engineering,target drift|model drift
+mlops,MLOps,machine learning operations
+experiment tracking,MLOps,mlflow tracking|tracking experiments
+mlflow,MLOps,ml flow|model registry
+dvc,MLOps,data version control
+model registry,MLOps,registered model|model versioning
+feature store,MLOps,feature repository|ml feature store
+airflow,Data Engineering,apache airflow|workflow orchestration
+prefect,Data Engineering,prefect workflow|workflow automation
+dagster,Data Engineering,data orchestrator|dagster pipeline
+spark,Data Engineering,apache spark|pyspark
+hadoop,Data Engineering,apache hadoop
+kafka,Data Engineering,apache kafka|event streaming
+rabbitmq,Data Engineering,message queue|rabbit mq
+etl,Data Engineering,extract transform load|data pipeline
+elt,Data Engineering,extract load transform
+data pipeline,Data Engineering,pipeline automation|data workflow
+data warehouse,Data Engineering,warehouse|data warehousing
+data lake,Data Engineering,lakehouse|data storage lake
+bigquery,Data Engineering,google bigquery
+snowflake,Data Engineering,snowflake warehouse
+redshift,Data Engineering,amazon redshift|aws redshift
+dbt,Data Engineering,data build tool
+excel,BI Tool,microsoft excel|spreadsheet
+google sheets,BI Tool,sheets|spreadsheet
+power bi,BI Tool,powerbi|power bi dashboard
+tableau,BI Tool,tableau dashboard
+looker studio,BI Tool,google data studio|looker
+statistics,Math,statistical analysis
+probability,Math,probability theory
+linear algebra,Math,matrix algebra
+calculus,Math,differentiation|integration
+optimization,Math,mathematical optimization
+hypothesis testing,Statistics,statistical testing
+a b testing,Statistics,ab testing|split testing
+confidence interval,Statistics,confidence intervals
+p value,Statistics,p-value|statistical significance
+communication,Soft Skill,communication skills
+teamwork,Soft Skill,team work|collaboration
+leadership,Soft Skill,leading team|team lead
+problem solving,Soft Skill,problem-solving|solving problems
+critical thinking,Soft Skill,analytical thinking
+adaptability,Soft Skill,flexibility|adaptive
+time management,Soft Skill,task management
+project management,Soft Skill,managing project
+presentation,Soft Skill,presentation skills
+documentation,Soft Skill,technical documentation
+stakeholder management,Soft Skill,stakeholder communication
+mentoring,Soft Skill,coaching|guiding team
